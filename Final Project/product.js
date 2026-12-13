@@ -4,14 +4,13 @@ let scarvesProduct = [
     { name:"لفحة كروشيه بيج دافئة", price: 40, img:"./img/scarf2.jpeg"},
     {name:"لفحة كروشيه حمراء دافئة", price:45, img:"./img/scarf3.jpeg"}, 
 ];
-document.getElementById("btn-scarves").addEventListener("click" , function() {
+let $scarves=document.querySelector("#btn-scarves")
+$scarves.addEventListener("click" , function() {
 
-   
-
- let area = document.getElementById("scarves-area");
+ let area = document.querySelector("#scarves-area");
  area.innerHTML = "";
 
- let bestBox = document.getElementById("bestseller-box");
+ let bestBox = document.querySelector("#bestseller-box");
  if(bestBox){
     bestBox.style.display = "none";
  }
