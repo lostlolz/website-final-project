@@ -13,19 +13,18 @@ body{
 }
 .headerj{
 display: flex;
-justify-content: end;
 align-items:center;
 padding:0px 0px;
 box-sizing:border-box ;
 width:100%;
 }
 h1{
+    justify-content: end;
     font-size:1.5rem;
-    align-content:left;
-    margin-left:10px;
+    margin-right:-2%;
 }
 #gg{
-   margin-right:90px;
+   margin-right:0%;
   
 }
 
@@ -332,13 +331,13 @@ margin:-10px 0 10px 0;
 @media (min-width:680px){
     h1{
     font-size:2rem;
-    align-content:left;
-    margin-left :5px;
+    justify-content:left;
+    margin-right:10%;
     }
 }
     #gg{
         content: url(./img/shopping-bag2.png);
-        margin-right:auto;
+        margin-left:2%;
         height:50px;
         
     } 
