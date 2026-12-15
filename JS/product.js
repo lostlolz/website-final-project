@@ -1,8 +1,8 @@
 let scarvesProduct = [
-    { name: "لفحة كروشيه بنية دافئة" , price: 42.5 , img:"./img/pp2.jpeg"}, 
-    { name: "لفحة كروشيه بتدرجات البني والبيج",price: 45, img:"./img/scarf1.jpeg"},
-    { name:"لفحة كروشيه بيج دافئة", price: 40, img:"./img/scarf2.jpeg"},
-    {name:"لفحة كروشيه حمراء دافئة", price:45, img:"./img/scarf3.jpeg"}, 
+    { name: "لفحة كروشيه بنية دافئة" , price: 42.5 , img:"../Final Project/img/pp2.jpeg"}, 
+    { name: "لفحة كروشيه بتدرجات البني والبيج",price: 45, img:"../Final Project/img/scarf1.jpeg"},
+    { name:"لفحة كروشيه بيج دافئة", price: 40, img:"../Final Project/img/scarf2.jpeg"},
+    {name:"لفحة كروشيه حمراء دافئة", price:45, img:"../Final Project/img/scarf3.jpeg"}, 
 ];
 let $scarves=document.querySelector("#btn-scarves")
 $scarves.addEventListener("click" , function() {
@@ -47,7 +47,7 @@ $scarves.addEventListener("click" , function() {
 
  let $add = document.createElement("img");
  $add.classList.add("bagg");
- $add.setAttribute("src", "./img/add.png");
+ $add.setAttribute("src", "../Final Project/img/add.png");
  $add.setAttribute("alt", "add to the bag");
  $div3.appendChild($add);
 
