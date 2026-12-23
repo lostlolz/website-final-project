@@ -1,4 +1,4 @@
-let cart = [];
+/*let cart = [];
 let saved = localStorage.getItem("cart");
 if (saved !== null) {
   cart = JSON.parse(saved);
@@ -26,4 +26,4 @@ function addToCart(product) {
   saveCart();
   carttotal();
   updateheader();
-}
+}*/

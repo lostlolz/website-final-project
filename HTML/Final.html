@@ -9,42 +9,48 @@
 </head>
 <body>
     <header >
-          <section class="header">
-            <div id="gg"><a><img src="../img/shopping-bag.png" alt="shoping bag" id="bag"></a></div>
-            <div><h1> DIF’ | دفء </h1></div>
-            <div><img src="../img/logo 1.png" alt="logo"></div>
-            <div></div><a><img src="../img/Vector.png" alt="list"></a></div>
-         </section>
+          
+        <div></div><a><img src="../img/Vector.png" alt="list"></a></div>
+        <div><img src="../img/logo 1.png" alt="logo"></div>
+        <div><h1> DIF’ | دفء </h1></div>
+        <div class="cart-info">
+            <div class="cart-icon">
+        <img src="../img/bag.svg" alt="Cart">
+        <span id="count">0</span>
+      </div>
+      <p id="total">₪Total: 0 </p>
+    </div>
+        
     </header>
     <main>
         <div id="nav" class="nav">
-            <div class="sdiv"><a href="" id="btn-all">الكل</a></div>
-            <div class="sdiv"><a href="#" id="btn-scarves">لفحات</a></div>
-            <div class="sdiv"><a href="">حقائب وميداليات</a></div>
-            <div class="sdiv"><a href="#">قفازات وطواقي</a></div>
-            <div class="sdiv"><a href="">ملابس اطفال</a></div>
-            <div class="sdiv"><a href="" >بوكسات هدايا</a></div>
+            <input type="text" id="search" placeholder="Search crochet....">
+            <div><button class="sdiv" id="allBtn">الكل</button></div>
+            <div><button class="sdiv" id="bagBtn">حقائب</button></div>
+            <div><button class="sdiv" id="keyBtn">ميداليات</button></div>
+            <div><button class="sdiv" id="scarfBtn" >لفحات وقفازات</button></div>
         </div>
-
+        
         <div class="side-imgs">
         </div>
-        <div id="all-area"></div>
-        <div id="scarves-area"></div>
-        <div id="bestseller-box">
-        <h2 class="title">الاكثر مبيعًا<img src="../img/fire-line.png" alt="" > </h2>
-        <div class="product"></div>
-        </div>
+        <div>
+        <h2 class="title" id="hh2">الاكثر مبيعًا<img src="../img/fire-line.png" alt="" > </h2>
+        <div class="product" id="bestseller"></div>
+    </div>
+    <br><br>
+    <div class="product" id="fproducts"></div>
         <div>
         
         </div>
         <div class="ram">
+            <div id="box">
+                 <p id="no">تفصيل خاص حسب ذوقك <img src="../img/sparkling-line.png" alt="sparkling" ></p>
+                 <div id="nnot">
+                 <p id="laf">تريدين لونًا معينًا أو اسمكِ مطرز على اللفحة؟</p>
+                 <p id="tor">اختاري درجة الصوف المفضلة لديك وسنقوم بحياكة لفحتك او ميداليتك الخاصة وتعليقها كهدية أنيقة.</p>
+                 </div>
         <img src="../img/footer note.png" alt="" id="note">
-       
-            <p id="no">تفصيل خاص حسب ذوقك <img src="../img/sparkling-line.png" alt="sparkling" ></p>
-            <div id="nnot">
-            <p id="laf">تريدين لونًا معينًا أو اسمكِ مطرز على اللفحة؟</p>
-            <p id="tor">اختاري درجة الصوف المفضلة لديك وسنقوم بحياكة لفحتك او ميداليتك الخاصة وتعليقها كهدية أنيقة.</p>
-            </div>
+        </div>
             <div>
             <p id="whatsapp">اطلبيه عبر واتساب<img src="../img/Vector70.png" alt=""></p>
             </div>
@@ -60,7 +66,9 @@
         <h2 id="j2"> DIF’ Shop | دفء &copy;</h2>
         </div>
     </footer>
+    <script src="../JS/all products.js"></script>
     <script src="../JS/Final.js"></script>
     <script src="../JS/product.js"></script>
+    <script src="../JS/cart.js"></script>
 </body>
 </html>
