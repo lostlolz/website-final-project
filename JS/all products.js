@@ -32,8 +32,7 @@ let products=[
     {name:"كفوف كروشيه ",price:30, img:"../img/gloves3.jpeg",bestSeller:"false",category:"gloves"},
     {name:"كفوف كروشيه ",price:30, img:"../img/gloves4.jpeg",bestSeller:"false",category:"gloves"},
     {name:"كفوف كروشيه ",price:30, img:"../img/gloves5.jpeg",bestSeller:"false",category:"gloves"},
-    {name:"كفوف كروشيه ",price:30, img:"../img/gloves6.jpeg",bestSeller:"false",category:"gloves"},
-    {name:"كفوف كروشيه ",price:30, img:"../img/gloves7.jpeg",bestSeller:"false",category:"gloves"},
+    
 
 
 ]
