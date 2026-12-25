@@ -550,3 +550,36 @@ font-size:1rem;
     border-radius: 50px;
 }
 }
+#products-area{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(230px,1fr));
+    gap: 20px;
+    padding: 24px;
+}
+.product-card{
+    background-color: #fbf7f4;
+    border: 1px solid #e5d8cf;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0 ,0,0.06);
+}
+.product-img {
+   width: 100%;
+   height: 210px;
+   border-radius: 10px;
+   display: block;
+}
+.product-card h3{
+    margin: 10px 0 6px;
+    font-size: 1rem;
+    color: #4a1c24;
+}
+.product-details {
+    display: none;
+    margin-top: 8px;
+    font-size: 0.92rem;
+}
+.product-details.open{
+    display: block;
+}
