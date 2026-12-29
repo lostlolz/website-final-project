@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | DIF</title>
+  <link rel="stylesheet" href="../CSS/Final.css">
+</head>
+<body class="checkout-page">
+  <header>
+    <button type="button" id="menuBtn" class="menu-Btn" aria-label="Open menu" aria-controls="menu">
+      <img src="../img/Vector.png" alt="">
+    </button>
+    <nav id="menu" class="menu">
+      <ul>
+        <li><a href="./Final.html">الصفحة الرئيسية</a></li>
+        <li><a href="./checkout.html">السلة</a></li>
+        <li><a href="./about.html">من نحن</a></li>
+        <li><a href="./contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <a href="./Final.html" class="logo-link" aria-label="DIF Shop home">
+      <img src="../img/logo 1.png" alt="DIF logo">
+    </a>
+    <div><h1>DIF’ | دفء</h1></div>
+    <a href="./checkout.html" class="cart-info" aria-label="Current cart">
+      <div class="cart-icon">
+        <img src="../img/bag.svg" alt="">
+        <span id="count">0</span>
+      </div>
+      <p id="total">₪Total: 0</p>
+    </a>
+  </header>
+
+  <nav id="mainNav" class="nav">
+    <a class="sdiv" href="./Final.html">All products</a>
+  </nav>
+
+  <main class="checkout-main">
+    <section class="checkout-card" aria-labelledby="checkoutTitle">
+      <h2 id="checkoutTitle">Checkout</h2>
+      <p id="summary"></p>
+
+      <form id="checkoutForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+        <span id="nameError" class="error" aria-live="polite"></span>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+        <span id="emailError" class="error" aria-live="polite"></span>
+
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" required>
+        <span id="phoneError" class="error" aria-live="polite"></span>
+
+        <label for="address">Address</label>
+        <input id="address" name="address" type="text" required>
+        <span id="addressError" class="error" aria-live="polite"></span>
+
+        <button type="submit" class="checkout-submit">Place Order</button>
+        <p id="orderMsg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="../JS/cart.js"></script>
+  <script src="../JS/checkout.js"></script>
+  <script src="../JS/menu.js"></script>
+</body>
+</html>
