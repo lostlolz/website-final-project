@@ -9,8 +9,15 @@
 </head>
 <body>
     <header >
-          
-        <div></div><a><img src="../img/Vector.png" alt="list"></a></div>
+        <button id="menuBtn" class="menu-Btn" aria-label="Open Menu"><img src="../img/Vector.png" alt="menu"></button>
+        <nav id="menu" class="menu">
+            <ul>
+                <li><a href="../HTML/Final.html">الصفحة الرئيسية</a></li>
+                <li><a href="../HTML/checkout.html">السلة</a></li>
+                <li><a href="../HTML/about.html">من نحن</a></li>
+                <li><a href="../HTML/contact.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
         <div><img src="../img/logo 1.png" alt="logo"></div>
         <div><h1> DIF’ | دفء </h1></div>
         <div class="cart-info">
@@ -30,7 +37,25 @@
             <div><button class="sdiv" id="keyBtn">ميداليات</button></div>
             <div><button class="sdiv" id="scarfBtn" >لفحات وقفازات</button></div>
         </div>
-        
+
+
+        <section class="banner">
+            <img id="banner" src="../img/dafe.png" alt="Dafe Banner">
+            <div class="banner-content">
+                <h2>حياكة يدوية بكل حب ودفء</h2>
+                <a href="Final.html" class="shop-now">تسوق الآن</a>
+
+            </div>
+            <div class="side-images">
+                <img src="../img/sp1.jpeg" alt="Side Image 1">
+                <img src="../img/gloves2.jpeg" alt="Side Image 2">
+            </div>
+            <div class="notices">
+            <span id="notice1">خصم موسم الشتاء 15%</span>
+            <span id="notice2">توصيل مجاني للطلبات التي تزيد عن 200₪</span>
+            </div>
+        </section>
+
         <div class="side-imgs">
         </div>
         <div>
@@ -71,5 +96,7 @@
     <script src="../JS/Final.js"></script>
     <script src="../JS/product.js"></script>
     <script src="../JS/cart.js"></script>
+    <script src="../JS/checkout.js"></script>
+    <script src="../JS/menu.js"></script>
 </body>
 </html>
