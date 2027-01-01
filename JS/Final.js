@@ -14,11 +14,61 @@
  $divp.classList.add("puct");
  $div.appendChild($divp);
 
+let $div=document.querySelector("#bestseller");
+let $divf= document.querySelector("#fproducts")
+let $count= document.querySelector("#count");
+let $total=document.querySelector("#total");
+let $h2 =document.querySelector("#hh2");
 
- let $img= document.createElement("img");
- $img.setAttribute("src", product[i].img);
- $img.setAttribute("alt", product[i].name);
- $divp.appendChild($img);
+let cart=[];
+
+     for (let i = 0; i< products.length; i++ ){
+           let product= products[i];
+           if(product.bestSeller==="true"){
+      let $divp=document.createElement("div");
+      $divp.classList.add("puct");
+      $div.appendChild($divp);
+     
+     
+      let $img= document.createElement("img");
+      $img.setAttribute("src", product.img);
+      $img.setAttribute("alt", product.name);
+      $divp.appendChild($img);
+     
+      let $h3=document.createElement("h3");
+      $h3.innerText=product.name;
+      $divp.appendChild($h3);
+     
+     let $div3=document.createElement("div");
+     $div3.classList.add("pricediv");
+     
+      let $price=document.createElement("p");
+      $price.classList.add("price")
+      $price.innerText= product.price+"₪";
+      $div3.appendChild($price);
+     
+      let $add=document.createElement("img");
+      $add.classList.add("bagg")
+      $add.setAttribute("src", "../img/add.png");
+      $add.setAttribute("alt","add to the bag");
+      
+     
+      $div3.appendChild($add);
+      $divp.appendChild($div3);
+     
+      $add.addEventListener("click", function(){
+          cart.push(product);
+          $count.innerText= cart.length;
+          let total=0
+          for(let k=0; k < cart.length; k++){
+               total= total+ cart[k].price;
+          }
+          $total.innerText="Total: "+ total+" ₪"
+      })
+    
+      }}
+
+
 
  let $h3=document.createElement("h3");
  $h3.innerText=product[i].name;

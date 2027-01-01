@@ -91,30 +91,34 @@ function showProducts(list) {
 
    for(let i = 0; i<list.length; i++) {
       let product = list[i];
-      let card = document.createElement("div");
-      card.className = "product-card";
 
-        let img= document.createElement("img");
-        img.src = product.img;
-        img.alt = product.name;
-        img.className = "product-img";
+      let $link = document.createElement("a");
+      $link.setAttribute("href","products.html?id="+product.id)
 
-        let title = document.createElement("h3");
-        title.textContent = product.name;
+      let $card = document.createElement("div");
+      $card.className = "product-card";
 
-        let desc = document.createElement("p");
-        desc.className = "product-desc";
-        desc.textContent = product.description || "";
+        let $img= document.createElement("img");
+        $img.src = product.img;
+        $img.alt = product.name;
+        $img.className = "product-img";
 
-        let price = document.createElement("p");
-        price.className = "product-price";
-        price.textContent = product.price + "₪";
+        let $title = document.createElement("h3");
+        $title.textContent = product.name;
 
-        let addBtn = document.createElement("button");
-        addBtn.type = "button";
-        addBtn.textContent = "Add to cart";
+        let $price = document.createElement("p");
+        $price.className = "product-price";
+        $price.textContent = product.price + "₪";
 
-        addBtn.addEventListener("click", function(){
+        let $desc = document.createElement("p");
+        $desc.className = "prodect-desc"
+        $desc.textContent = product.description;
+
+        let $addBtn = document.createElement("button");
+        $addBtn.type = "button";
+        $addBtn.textContent = "Add to cart";
+
+        $addBtn.addEventListener("click", function(){
          cart.push(product);
 
          if ($count){
@@ -128,7 +132,23 @@ function showProducts(list) {
             $total.textContent = "Total:" + total+"₪";
          }
         });
-       card.append(img,title,desc,price,addBtn);
-       container.appendChild(card);
+      $link.appendChild($img);
+      $card.appendChild($link);
+      $card.appendChild($title);
+      $card.appendChild($desc);
+      $card.appendChild($price);
+      $card.appendChild($addBtn);
+      container.appendChild($card);
    }
 }
+let themeBtn = document.querySelector("#theme-toggle");
+
+themeBtn.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+    if(document.body.classList.contains("dark-mode")) {
+        themeBtn.textContent = "Light mode";
+    } else {
+        themeBtn.textContent = "Dark mode"
+    }
+   });
+   

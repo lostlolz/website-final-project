@@ -1,5 +1,5 @@
 let products = [
-    { id: 1, name: "لفحة كروشيه بنية دافئة" , price: 42.5 ,category: "scarves" , img:"../img/pp2.jpeg", description:"قطعة دافئة بتضيف لمسة كلاسيكية لاطلالتك اليومية"}, 
+    { id: 1, name: "لفحة كروشيه بنية دافئة" , price: 42.5 ,category: "scarves" , img:"../img/scarf0.jpeg", description:"قطعة دافئة بتضيف لمسة كلاسيكية لاطلالتك اليومية"}, 
     { id: 2, name: "لفحة كروشيه بتدرجات البني والبيج",price: 45, category: "scarves", img:"../img/scarf1.jpeg", description:"انيقة بالوان ترابية متدرجة تناسب اغلب ملابسك"},
     { id: 3, name:"لفحة كروشيه بيج دافئة", price: 40, category: "scarves", img:"../img/scarf2.jpeg", description:"ناعمة وهادئه مثالية لاطلالتك اليومية البسيطة"},
     { id: 4, name:"لفحة كروشيه حمراء دافئة", price: 45, category: "scarves", img:"../img/scarf3.jpeg", description:"مميزة للشتاء تضيف لمسة حيوية لشتائك"}, 
